@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 40px;
+    font-size: 3rem;
+}
+
+h1 span {
+    color: #667eea;
+}
+
+.search-box {
+    display: flex;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+#word-input {
+    flex: 1;
+    padding: 18px 25px;
+    font-size: 1.1rem;
+    border: none;
+    outline: none;
+}
+
+#search-btn {
+    padding: 0 40px;
+    background: #667eea;
+    color: white;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#search-btn:hover {
+    background: #5648c0;
+}
+
+.result-hidden, .error-hidden {
+    display: none;
+}
+
+.word-title {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.phonetic {
+    font-size: 1.3rem;
+    color: #667eea;
+    margin-bottom: 20px;
+}
+
+.audio-btn {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.meaning {
+    margin: 30px 0;
+    padding: 20px;
+    background: #f8f9ff;
+    border-radius: 15px;
+    border-left: 5px solid #667eea;
+}
+
+.part-of-speech {
+    font-weight: bold;
+    color: #667eea;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.definition {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.example {
+    color: #666;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.synonyms {
+    margin-top: 15px;
+}
+
+.synonyms strong {
+    color: #667eea;
+}
+
+.error {
+    background: #ffcccc;
+    color: #d63031;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.2rem;
+}
